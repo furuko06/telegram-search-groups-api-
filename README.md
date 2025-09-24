@@ -13,8 +13,8 @@ Una API para buscar enlaces públicos y privados de Telegram usando palabras cla
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/telegram-api.git
-cd telegram-api
+git clone https://github.com/furuko06/telegram-search-groups-api-.git
+cd telegram-search-groups-api-
 
 # Instalar dependencias
 pip install -r requirements.txt
